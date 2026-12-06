@@ -1,0 +1,1416 @@
+{
+  "splits": [
+    {
+      "name": "Rothenhusen",
+      "distance_km": 12.5
+    },
+    {
+      "name": "Ziel",
+      "distance_km": 26.0
+    }
+  ],
+  "finisher": 1267,
+  "dns": 556,
+  "dnf": 24,
+  "dsq": 7,
+  "M": {
+    "Top10": [
+      {
+        "pos_overall": "1",
+        "pos_gender": 1,
+        "pos_ag": "1",
+        "bib": "3718",
+        "first_name": "Hauke",
+        "last_name": "Timme",
+        "club": "TSV Fahrdorf",
+        "age_group": "35",
+        "splits": [
+          {
+            "time": "0:44:07",
+            "sec": 2647
+          },
+          {
+            "time": "1:32:39",
+            "sec": 5559
+          }
+        ]
+      },
+      {
+        "pos_overall": "2",
+        "pos_gender": 2,
+        "pos_ag": "2",
+        "bib": "3392",
+        "first_name": "Dieter",
+        "last_name": "Schwarzkopf",
+        "club": "MTV Heide",
+        "age_group": "35",
+        "splits": [
+          {
+            "time": "0:44:06",
+            "sec": 2646
+          },
+          {
+            "time": "1:33:08",
+            "sec": 5588
+          }
+        ]
+      },
+      {
+        "pos_overall": "3",
+        "pos_gender": 3,
+        "pos_ag": "1",
+        "bib": "3839",
+        "first_name": "Cyprien",
+        "last_name": "Marcos",
+        "club": "Berlin Braves",
+        "age_group": "30",
+        "splits": [
+          {
+            "time": "0:45:03",
+            "sec": 2703
+          },
+          {
+            "time": "1:34:20",
+            "sec": 5660
+          }
+        ]
+      },
+      {
+        "pos_overall": "4",
+        "pos_gender": 4,
+        "pos_ag": "3",
+        "bib": "3853",
+        "first_name": "Patrick",
+        "last_name": "Pilz",
+        "club": "Hamburg Running",
+        "age_group": "35",
+        "splits": [
+          {
+            "time": "0:46:40",
+            "sec": 2800
+          },
+          {
+            "time": "1:36:47",
+            "sec": 5807
+          }
+        ]
+      },
+      {
+        "pos_overall": "5",
+        "pos_gender": 5,
+        "pos_ag": "1",
+        "bib": "2817",
+        "first_name": "Steffen",
+        "last_name": "Reichert",
+        "club": "(Luhmühlen)",
+        "age_group": "45",
+        "splits": [
+          {
+            "time": "0:46:35",
+            "sec": 2795
+          },
+          {
+            "time": "1:38:00",
+            "sec": 5880
+          }
+        ]
+      },
+      {
+        "pos_overall": "6",
+        "pos_gender": 6,
+        "pos_ag": "1",
+        "bib": "2009",
+        "first_name": "Adrian",
+        "last_name": "Andresen",
+        "club": "(Hamburg)",
+        "age_group": "20",
+        "splits": [
+          {
+            "time": "0:46:24",
+            "sec": 2784
+          },
+          {
+            "time": "1:38:41",
+            "sec": 5921
+          }
+        ]
+      },
+      {
+        "pos_overall": "7",
+        "pos_gender": 7,
+        "pos_ag": "1",
+        "bib": "2038",
+        "first_name": "Christian",
+        "last_name": "Beck",
+        "club": "(Hamburg)",
+        "age_group": "40",
+        "splits": [
+          {
+            "time": "0:47:59",
+            "sec": 2879
+          },
+          {
+            "time": "1:39:06",
+            "sec": 5946
+          }
+        ]
+      },
+      {
+        "pos_overall": "8",
+        "pos_gender": 8,
+        "pos_ag": "2",
+        "bib": "3018",
+        "first_name": "Luigi",
+        "last_name": "Babusci",
+        "club": "BSG Siemens Hamburg",
+        "age_group": "45",
+        "splits": [
+          {
+            "time": "0:47:41",
+            "sec": 2861
+          },
+          {
+            "time": "1:40:36",
+            "sec": 6036
+          }
+        ]
+      },
+      {
+        "pos_overall": "9",
+        "pos_gender": 9,
+        "pos_ag": "4",
+        "bib": "2945",
+        "first_name": "Stefan",
+        "last_name": "Lampe",
+        "club": "B.A.S.H. Runners",
+        "age_group": "35",
+        "splits": [
+          {
+            "time": "0:48:24",
+            "sec": 2904
+          },
+          {
+            "time": "1:41:04",
+            "sec": 6064
+          }
+        ]
+      },
+      {
+        "pos_overall": "10",
+        "pos_gender": 10,
+        "pos_ag": "3",
+        "bib": "3595",
+        "first_name": "Jenja",
+        "last_name": "Mamerow",
+        "club": "SV Großhansdorf",
+        "age_group": "45",
+        "splits": [
+          {
+            "time": "0:48:42",
+            "sec": 2922
+          },
+          {
+            "time": "1:42:11",
+            "sec": 6131
+          }
+        ]
+      }
+    ],
+    "histogram": {
+      "buckets": [
+        {
+          "range_start": 4200,
+          "range_end": 4800,
+          "count": 0
+        },
+        {
+          "range_start": 4800,
+          "range_end": 5400,
+          "count": 0
+        },
+        {
+          "range_start": 5400,
+          "range_end": 6000,
+          "count": 7
+        },
+        {
+          "range_start": 6000,
+          "range_end": 6600,
+          "count": 26
+        },
+        {
+          "range_start": 6600,
+          "range_end": 7200,
+          "count": 73
+        },
+        {
+          "range_start": 7200,
+          "range_end": 7800,
+          "count": 109
+        },
+        {
+          "range_start": 7800,
+          "range_end": 8400,
+          "count": 126
+        },
+        {
+          "range_start": 8400,
+          "range_end": 9000,
+          "count": 174
+        },
+        {
+          "range_start": 9000,
+          "range_end": 9600,
+          "count": 123
+        },
+        {
+          "range_start": 9600,
+          "range_end": 10200,
+          "count": 98
+        },
+        {
+          "range_start": 10200,
+          "range_end": 10800,
+          "count": 61
+        },
+        {
+          "range_start": 10800,
+          "range_end": 11400,
+          "count": 28
+        },
+        {
+          "range_start": 11400,
+          "range_end": 12000,
+          "count": 10
+        },
+        {
+          "range_start": 12000,
+          "range_end": 12600,
+          "count": 4
+        },
+        {
+          "range_start": 12600,
+          "range_end": 13200,
+          "count": 0
+        },
+        {
+          "range_start": 13200,
+          "range_end": 13800,
+          "count": 3
+        },
+        {
+          "range_start": 13800,
+          "range_end": 14400,
+          "count": 0
+        }
+      ]
+    },
+    "statistics": {
+      "Overall": {
+        "winner": {
+          "sec": 5559,
+          "hhmmss": "01:32:39"
+        },
+        "podium": {
+          "sec": 5660,
+          "hhmmss": "01:34:20"
+        },
+        "percentile_10": {
+          "sec": 7011,
+          "hhmmss": "01:56:51"
+        },
+        "percentile_25": {
+          "sec": 7774,
+          "hhmmss": "02:09:34"
+        },
+        "median": {
+          "sec": 8650,
+          "hhmmss": "02:24:10"
+        },
+        "average": {
+          "sec": 8705,
+          "hhmmss": "02:25:05"
+        },
+        "count": 842
+      },
+      "20": {
+        "winner": {
+          "sec": 5921,
+          "hhmmss": "01:38:41"
+        },
+        "podium": {
+          "sec": 6312,
+          "hhmmss": "01:45:12"
+        },
+        "percentile_10": {
+          "sec": 6879,
+          "hhmmss": "01:54:39"
+        },
+        "percentile_25": {
+          "sec": 7767,
+          "hhmmss": "02:09:27"
+        },
+        "median": {
+          "sec": 8767,
+          "hhmmss": "02:26:07"
+        },
+        "average": {
+          "sec": 8779,
+          "hhmmss": "02:26:19"
+        },
+        "count": 98
+      },
+      "30": {
+        "winner": {
+          "sec": 5660,
+          "hhmmss": "01:34:20"
+        },
+        "podium": {
+          "sec": 6547,
+          "hhmmss": "01:49:07"
+        },
+        "percentile_10": {
+          "sec": 7025,
+          "hhmmss": "01:57:05"
+        },
+        "percentile_25": {
+          "sec": 7710,
+          "hhmmss": "02:08:30"
+        },
+        "median": {
+          "sec": 8559,
+          "hhmmss": "02:22:39"
+        },
+        "average": {
+          "sec": 8604,
+          "hhmmss": "02:23:24"
+        },
+        "count": 89
+      },
+      "35": {
+        "winner": {
+          "sec": 5559,
+          "hhmmss": "01:32:39"
+        },
+        "podium": {
+          "sec": 5807,
+          "hhmmss": "01:36:47"
+        },
+        "percentile_10": {
+          "sec": 6586,
+          "hhmmss": "01:49:46"
+        },
+        "percentile_25": {
+          "sec": 7306,
+          "hhmmss": "02:01:46"
+        },
+        "median": {
+          "sec": 8476,
+          "hhmmss": "02:21:16"
+        },
+        "average": {
+          "sec": 8351,
+          "hhmmss": "02:19:11"
+        },
+        "count": 128
+      },
+      "40": {
+        "winner": {
+          "sec": 5946,
+          "hhmmss": "01:39:06"
+        },
+        "podium": {
+          "sec": 6534,
+          "hhmmss": "01:48:54"
+        },
+        "percentile_10": {
+          "sec": 7352,
+          "hhmmss": "02:02:32"
+        },
+        "percentile_25": {
+          "sec": 7820,
+          "hhmmss": "02:10:20"
+        },
+        "median": {
+          "sec": 8541,
+          "hhmmss": "02:22:21"
+        },
+        "average": {
+          "sec": 8638,
+          "hhmmss": "02:23:58"
+        },
+        "count": 116
+      },
+      "45": {
+        "winner": {
+          "sec": 5880,
+          "hhmmss": "01:38:00"
+        },
+        "podium": {
+          "sec": 6131,
+          "hhmmss": "01:42:11"
+        },
+        "percentile_10": {
+          "sec": 7036,
+          "hhmmss": "01:57:16"
+        },
+        "percentile_25": {
+          "sec": 7654,
+          "hhmmss": "02:07:34"
+        },
+        "median": {
+          "sec": 8533,
+          "hhmmss": "02:22:13"
+        },
+        "average": {
+          "sec": 8577,
+          "hhmmss": "02:22:57"
+        },
+        "count": 127
+      },
+      "50": {
+        "winner": {
+          "sec": 6607,
+          "hhmmss": "01:50:07"
+        },
+        "podium": {
+          "sec": 6947,
+          "hhmmss": "01:55:47"
+        },
+        "percentile_10": {
+          "sec": 7354,
+          "hhmmss": "02:02:34"
+        },
+        "percentile_25": {
+          "sec": 7969,
+          "hhmmss": "02:12:49"
+        },
+        "median": {
+          "sec": 8738,
+          "hhmmss": "02:25:38"
+        },
+        "average": {
+          "sec": 8728,
+          "hhmmss": "02:25:28"
+        },
+        "count": 90
+      },
+      "55": {
+        "winner": {
+          "sec": 6758,
+          "hhmmss": "01:52:38"
+        },
+        "podium": {
+          "sec": 6999,
+          "hhmmss": "01:56:39"
+        },
+        "percentile_10": {
+          "sec": 7355,
+          "hhmmss": "02:02:35"
+        },
+        "percentile_25": {
+          "sec": 7821,
+          "hhmmss": "02:10:21"
+        },
+        "median": {
+          "sec": 8639,
+          "hhmmss": "02:23:59"
+        },
+        "average": {
+          "sec": 8745,
+          "hhmmss": "02:25:45"
+        },
+        "count": 85
+      },
+      "60": {
+        "winner": {
+          "sec": 6870,
+          "hhmmss": "01:54:30"
+        },
+        "podium": {
+          "sec": 7583,
+          "hhmmss": "02:06:23"
+        },
+        "percentile_10": {
+          "sec": 7936,
+          "hhmmss": "02:12:16"
+        },
+        "percentile_25": {
+          "sec": 8635,
+          "hhmmss": "02:23:55"
+        },
+        "median": {
+          "sec": 9103,
+          "hhmmss": "02:31:43"
+        },
+        "average": {
+          "sec": 9206,
+          "hhmmss": "02:33:26"
+        },
+        "count": 58
+      },
+      "65": {
+        "winner": {
+          "sec": 7395,
+          "hhmmss": "02:03:15"
+        },
+        "podium": {
+          "sec": 8255,
+          "hhmmss": "02:17:35"
+        },
+        "percentile_10": {
+          "sec": 8445,
+          "hhmmss": "02:20:45"
+        },
+        "percentile_25": {
+          "sec": 8922,
+          "hhmmss": "02:28:42"
+        },
+        "median": {
+          "sec": 9529,
+          "hhmmss": "02:38:49"
+        },
+        "average": {
+          "sec": 9476,
+          "hhmmss": "02:37:56"
+        },
+        "count": 28
+      },
+      "70": {
+        "winner": {
+          "sec": 9321,
+          "hhmmss": "02:35:21"
+        },
+        "podium": {
+          "sec": 9603,
+          "hhmmss": "02:40:03"
+        },
+        "percentile_10": {
+          "sec": 9517,
+          "hhmmss": "02:38:37"
+        },
+        "percentile_25": {
+          "sec": 9602,
+          "hhmmss": "02:40:02"
+        },
+        "median": {
+          "sec": 10036,
+          "hhmmss": "02:47:16"
+        },
+        "average": {
+          "sec": 10529,
+          "hhmmss": "02:55:29"
+        },
+        "count": 8
+      },
+      "75": {
+        "winner": {
+          "sec": 8959,
+          "hhmmss": "02:29:19"
+        },
+        "podium": {
+          "sec": 10378,
+          "hhmmss": "02:52:58"
+        },
+        "percentile_10": {
+          "sec": 9101,
+          "hhmmss": "02:31:41"
+        },
+        "percentile_25": {
+          "sec": 9314,
+          "hhmmss": "02:35:14"
+        },
+        "median": {
+          "sec": 9668,
+          "hhmmss": "02:41:08"
+        },
+        "average": {
+          "sec": 9668,
+          "hhmmss": "02:41:08"
+        },
+        "count": 2
+      },
+      "80": {
+        "winner": {
+          "sec": 0,
+          "hhmmss": "00:00:00"
+        },
+        "podium": {
+          "sec": 0,
+          "hhmmss": "00:00:00"
+        },
+        "percentile_10": {
+          "sec": 0,
+          "hhmmss": "00:00:00"
+        },
+        "percentile_25": {
+          "sec": 0,
+          "hhmmss": "00:00:00"
+        },
+        "median": {
+          "sec": 0,
+          "hhmmss": "00:00:00"
+        },
+        "average": {
+          "sec": 0,
+          "hhmmss": "00:00:00"
+        },
+        "count": 0
+      },
+      "J U18": {
+        "winner": {
+          "sec": 0,
+          "hhmmss": "00:00:00"
+        },
+        "podium": {
+          "sec": 0,
+          "hhmmss": "00:00:00"
+        },
+        "percentile_10": {
+          "sec": 0,
+          "hhmmss": "00:00:00"
+        },
+        "percentile_25": {
+          "sec": 0,
+          "hhmmss": "00:00:00"
+        },
+        "median": {
+          "sec": 0,
+          "hhmmss": "00:00:00"
+        },
+        "average": {
+          "sec": 0,
+          "hhmmss": "00:00:00"
+        },
+        "count": 0
+      },
+      "J U20": {
+        "winner": {
+          "sec": 6203,
+          "hhmmss": "01:43:23"
+        },
+        "podium": {
+          "sec": 7920,
+          "hhmmss": "02:12:00"
+        },
+        "percentile_10": {
+          "sec": 7194,
+          "hhmmss": "01:59:54"
+        },
+        "percentile_25": {
+          "sec": 8072,
+          "hhmmss": "02:14:32"
+        },
+        "median": {
+          "sec": 8508,
+          "hhmmss": "02:21:48"
+        },
+        "average": {
+          "sec": 8611,
+          "hhmmss": "02:23:31"
+        },
+        "count": 13
+      }
+    }
+  },
+  "W": {
+    "Top10": [
+      {
+        "pos_overall": "31",
+        "pos_gender": 1,
+        "pos_ag": "1",
+        "bib": "3139",
+        "first_name": "Christiane",
+        "last_name": "Lenertz",
+        "club": "Hamburg Running",
+        "age_group": "40",
+        "splits": [
+          {
+            "time": "0:52:15",
+            "sec": 3135
+          },
+          {
+            "time": "1:49:22",
+            "sec": 6562
+          }
+        ]
+      },
+      {
+        "pos_overall": "40",
+        "pos_gender": 2,
+        "pos_ag": "2",
+        "bib": "3280",
+        "first_name": "Laura",
+        "last_name": "Deimann",
+        "club": "LBV Phönix Lübeck",
+        "age_group": "40",
+        "splits": [
+          {
+            "time": "0:52:35",
+            "sec": 3155
+          },
+          {
+            "time": "1:51:24",
+            "sec": 6684
+          }
+        ]
+      },
+      {
+        "pos_overall": "44",
+        "pos_gender": 3,
+        "pos_ag": "3",
+        "bib": "2907",
+        "first_name": "Cecile",
+        "last_name": "Kurr Otero",
+        "club": "Airbus SG",
+        "age_group": "40",
+        "splits": [
+          {
+            "time": "0:53:38",
+            "sec": 3218
+          },
+          {
+            "time": "1:52:01",
+            "sec": 6721
+          }
+        ]
+      },
+      {
+        "pos_overall": "52",
+        "pos_gender": 4,
+        "pos_ag": "4",
+        "bib": "3146",
+        "first_name": "Miriam",
+        "last_name": "Bruns",
+        "club": "Hamburger Laufladen",
+        "age_group": "40",
+        "splits": [
+          {
+            "time": "0:53:38",
+            "sec": 3218
+          },
+          {
+            "time": "1:52:49",
+            "sec": 6769
+          }
+        ]
+      },
+      {
+        "pos_overall": "53",
+        "pos_gender": 5,
+        "pos_ag": "1",
+        "bib": "3135",
+        "first_name": "Julia Cathrin",
+        "last_name": "Abröll",
+        "club": "Hamburg Running",
+        "age_group": "20",
+        "splits": [
+          {
+            "time": "0:53:45",
+            "sec": 3225
+          },
+          {
+            "time": "1:52:50",
+            "sec": 6770
+          }
+        ]
+      },
+      {
+        "pos_overall": "54",
+        "pos_gender": 6,
+        "pos_ag": "2",
+        "bib": "3136",
+        "first_name": "Lola",
+        "last_name": "Hanisch",
+        "club": "Hamburg Running",
+        "age_group": "20",
+        "splits": [
+          {
+            "time": "0:53:45",
+            "sec": 3225
+          },
+          {
+            "time": "1:52:56",
+            "sec": 6776
+          }
+        ]
+      },
+      {
+        "pos_overall": "55",
+        "pos_gender": 7,
+        "pos_ag": "1",
+        "bib": "3382",
+        "first_name": "Sandra",
+        "last_name": "Wittfoht",
+        "club": "Möllner SV",
+        "age_group": "45",
+        "splits": [
+          {
+            "time": "0:55:04",
+            "sec": 3304
+          },
+          {
+            "time": "1:53:01",
+            "sec": 6781
+          }
+        ]
+      },
+      {
+        "pos_overall": "65",
+        "pos_gender": 8,
+        "pos_ag": "3",
+        "bib": "3281",
+        "first_name": "Friederike Felizitas",
+        "last_name": "Jung",
+        "club": "LBV Phönix Lübeck",
+        "age_group": "20",
+        "splits": [
+          {
+            "time": "0:54:42",
+            "sec": 3282
+          },
+          {
+            "time": "1:54:06",
+            "sec": 6846
+          }
+        ]
+      },
+      {
+        "pos_overall": "68",
+        "pos_gender": 9,
+        "pos_ag": "1",
+        "bib": "2204",
+        "first_name": "Anna",
+        "last_name": "Glaszé",
+        "club": "(Rostock)",
+        "age_group": "30",
+        "splits": [
+          {
+            "time": "0:54:54",
+            "sec": 3294
+          },
+          {
+            "time": "1:54:30",
+            "sec": 6870
+          }
+        ]
+      },
+      {
+        "pos_overall": "79",
+        "pos_gender": 10,
+        "pos_ag": "4",
+        "bib": "2049",
+        "first_name": "Merle",
+        "last_name": "Beims",
+        "club": "(Potsdam)",
+        "age_group": "20",
+        "splits": [
+          {
+            "time": "0:54:59",
+            "sec": 3299
+          },
+          {
+            "time": "1:55:38",
+            "sec": 6938
+          }
+        ]
+      }
+    ],
+    "histogram": {
+      "buckets": [
+        {
+          "range_start": 4200,
+          "range_end": 4800,
+          "count": 0
+        },
+        {
+          "range_start": 4800,
+          "range_end": 5400,
+          "count": 0
+        },
+        {
+          "range_start": 5400,
+          "range_end": 6000,
+          "count": 0
+        },
+        {
+          "range_start": 6000,
+          "range_end": 6600,
+          "count": 1
+        },
+        {
+          "range_start": 6600,
+          "range_end": 7200,
+          "count": 15
+        },
+        {
+          "range_start": 7200,
+          "range_end": 7800,
+          "count": 15
+        },
+        {
+          "range_start": 7800,
+          "range_end": 8400,
+          "count": 35
+        },
+        {
+          "range_start": 8400,
+          "range_end": 9000,
+          "count": 65
+        },
+        {
+          "range_start": 9000,
+          "range_end": 9600,
+          "count": 66
+        },
+        {
+          "range_start": 9600,
+          "range_end": 10200,
+          "count": 84
+        },
+        {
+          "range_start": 10200,
+          "range_end": 10800,
+          "count": 57
+        },
+        {
+          "range_start": 10800,
+          "range_end": 11400,
+          "count": 42
+        },
+        {
+          "range_start": 11400,
+          "range_end": 12000,
+          "count": 31
+        },
+        {
+          "range_start": 12000,
+          "range_end": 12600,
+          "count": 6
+        },
+        {
+          "range_start": 12600,
+          "range_end": 13200,
+          "count": 3
+        },
+        {
+          "range_start": 13200,
+          "range_end": 13800,
+          "count": 5
+        },
+        {
+          "range_start": 13800,
+          "range_end": 14400,
+          "count": 0
+        }
+      ]
+    },
+    "statistics": {
+      "Overall": {
+        "winner": {
+          "sec": 6562,
+          "hhmmss": "01:49:22"
+        },
+        "podium": {
+          "sec": 6721,
+          "hhmmss": "01:52:01"
+        },
+        "percentile_10": {
+          "sec": 8067,
+          "hhmmss": "02:14:27"
+        },
+        "percentile_25": {
+          "sec": 8834,
+          "hhmmss": "02:27:14"
+        },
+        "median": {
+          "sec": 9720,
+          "hhmmss": "02:42:00"
+        },
+        "average": {
+          "sec": 9710,
+          "hhmmss": "02:41:50"
+        },
+        "count": 425
+      },
+      "20": {
+        "winner": {
+          "sec": 6770,
+          "hhmmss": "01:52:50"
+        },
+        "podium": {
+          "sec": 6846,
+          "hhmmss": "01:54:06"
+        },
+        "percentile_10": {
+          "sec": 7911,
+          "hhmmss": "02:11:51"
+        },
+        "percentile_25": {
+          "sec": 8695,
+          "hhmmss": "02:24:55"
+        },
+        "median": {
+          "sec": 9682,
+          "hhmmss": "02:41:22"
+        },
+        "average": {
+          "sec": 9495,
+          "hhmmss": "02:38:15"
+        },
+        "count": 98
+      },
+      "30": {
+        "winner": {
+          "sec": 6870,
+          "hhmmss": "01:54:30"
+        },
+        "podium": {
+          "sec": 7745,
+          "hhmmss": "02:09:05"
+        },
+        "percentile_10": {
+          "sec": 8128,
+          "hhmmss": "02:15:28"
+        },
+        "percentile_25": {
+          "sec": 8762,
+          "hhmmss": "02:26:02"
+        },
+        "median": {
+          "sec": 9548,
+          "hhmmss": "02:39:08"
+        },
+        "average": {
+          "sec": 9653,
+          "hhmmss": "02:40:53"
+        },
+        "count": 48
+      },
+      "35": {
+        "winner": {
+          "sec": 6966,
+          "hhmmss": "01:56:06"
+        },
+        "podium": {
+          "sec": 7484,
+          "hhmmss": "02:04:44"
+        },
+        "percentile_10": {
+          "sec": 7848,
+          "hhmmss": "02:10:48"
+        },
+        "percentile_25": {
+          "sec": 8408,
+          "hhmmss": "02:20:08"
+        },
+        "median": {
+          "sec": 9004,
+          "hhmmss": "02:30:04"
+        },
+        "average": {
+          "sec": 9249,
+          "hhmmss": "02:34:09"
+        },
+        "count": 41
+      },
+      "40": {
+        "winner": {
+          "sec": 6562,
+          "hhmmss": "01:49:22"
+        },
+        "podium": {
+          "sec": 6721,
+          "hhmmss": "01:52:01"
+        },
+        "percentile_10": {
+          "sec": 7612,
+          "hhmmss": "02:06:52"
+        },
+        "percentile_25": {
+          "sec": 8686,
+          "hhmmss": "02:24:46"
+        },
+        "median": {
+          "sec": 9657,
+          "hhmmss": "02:40:57"
+        },
+        "average": {
+          "sec": 9606,
+          "hhmmss": "02:40:06"
+        },
+        "count": 74
+      },
+      "45": {
+        "winner": {
+          "sec": 6781,
+          "hhmmss": "01:53:01"
+        },
+        "podium": {
+          "sec": 7072,
+          "hhmmss": "01:57:52"
+        },
+        "percentile_10": {
+          "sec": 8228,
+          "hhmmss": "02:17:08"
+        },
+        "percentile_25": {
+          "sec": 9033,
+          "hhmmss": "02:30:33"
+        },
+        "median": {
+          "sec": 9957,
+          "hhmmss": "02:45:57"
+        },
+        "average": {
+          "sec": 9869,
+          "hhmmss": "02:44:29"
+        },
+        "count": 47
+      },
+      "50": {
+        "winner": {
+          "sec": 7854,
+          "hhmmss": "02:10:54"
+        },
+        "podium": {
+          "sec": 8386,
+          "hhmmss": "02:19:46"
+        },
+        "percentile_10": {
+          "sec": 8640,
+          "hhmmss": "02:24:00"
+        },
+        "percentile_25": {
+          "sec": 9011,
+          "hhmmss": "02:30:11"
+        },
+        "median": {
+          "sec": 9940,
+          "hhmmss": "02:45:40"
+        },
+        "average": {
+          "sec": 9961,
+          "hhmmss": "02:46:01"
+        },
+        "count": 43
+      },
+      "55": {
+        "winner": {
+          "sec": 7809,
+          "hhmmss": "02:10:09"
+        },
+        "podium": {
+          "sec": 8491,
+          "hhmmss": "02:21:31"
+        },
+        "percentile_10": {
+          "sec": 8686,
+          "hhmmss": "02:24:46"
+        },
+        "percentile_25": {
+          "sec": 9257,
+          "hhmmss": "02:34:17"
+        },
+        "median": {
+          "sec": 10103,
+          "hhmmss": "02:48:23"
+        },
+        "average": {
+          "sec": 10113,
+          "hhmmss": "02:48:33"
+        },
+        "count": 41
+      },
+      "60": {
+        "winner": {
+          "sec": 8220,
+          "hhmmss": "02:17:00"
+        },
+        "podium": {
+          "sec": 9177,
+          "hhmmss": "02:32:57"
+        },
+        "percentile_10": {
+          "sec": 9098,
+          "hhmmss": "02:31:38"
+        },
+        "percentile_25": {
+          "sec": 9610,
+          "hhmmss": "02:40:10"
+        },
+        "median": {
+          "sec": 9948,
+          "hhmmss": "02:45:48"
+        },
+        "average": {
+          "sec": 10313,
+          "hhmmss": "02:51:53"
+        },
+        "count": 16
+      },
+      "65": {
+        "winner": {
+          "sec": 8164,
+          "hhmmss": "02:16:04"
+        },
+        "podium": {
+          "sec": 9089,
+          "hhmmss": "02:31:29"
+        },
+        "percentile_10": {
+          "sec": 8303,
+          "hhmmss": "02:18:23"
+        },
+        "percentile_25": {
+          "sec": 8604,
+          "hhmmss": "02:23:24"
+        },
+        "median": {
+          "sec": 9350,
+          "hhmmss": "02:35:50"
+        },
+        "average": {
+          "sec": 9260,
+          "hhmmss": "02:34:20"
+        },
+        "count": 6
+      },
+      "70": {
+        "winner": {
+          "sec": 10648,
+          "hhmmss": "02:57:28"
+        },
+        "podium": {
+          "sec": 10648,
+          "hhmmss": "02:57:28"
+        },
+        "percentile_10": {
+          "sec": 10648,
+          "hhmmss": "02:57:28"
+        },
+        "percentile_25": {
+          "sec": 10648,
+          "hhmmss": "02:57:28"
+        },
+        "median": {
+          "sec": 10648,
+          "hhmmss": "02:57:28"
+        },
+        "average": {
+          "sec": 10648,
+          "hhmmss": "02:57:28"
+        },
+        "count": 1
+      },
+      "75": {
+        "winner": {
+          "sec": 0,
+          "hhmmss": "00:00:00"
+        },
+        "podium": {
+          "sec": 0,
+          "hhmmss": "00:00:00"
+        },
+        "percentile_10": {
+          "sec": 0,
+          "hhmmss": "00:00:00"
+        },
+        "percentile_25": {
+          "sec": 0,
+          "hhmmss": "00:00:00"
+        },
+        "median": {
+          "sec": 0,
+          "hhmmss": "00:00:00"
+        },
+        "average": {
+          "sec": 0,
+          "hhmmss": "00:00:00"
+        },
+        "count": 0
+      },
+      "80": {
+        "winner": {
+          "sec": 0,
+          "hhmmss": "00:00:00"
+        },
+        "podium": {
+          "sec": 0,
+          "hhmmss": "00:00:00"
+        },
+        "percentile_10": {
+          "sec": 0,
+          "hhmmss": "00:00:00"
+        },
+        "percentile_25": {
+          "sec": 0,
+          "hhmmss": "00:00:00"
+        },
+        "median": {
+          "sec": 0,
+          "hhmmss": "00:00:00"
+        },
+        "average": {
+          "sec": 0,
+          "hhmmss": "00:00:00"
+        },
+        "count": 0
+      },
+      "J U18": {
+        "winner": {
+          "sec": 0,
+          "hhmmss": "00:00:00"
+        },
+        "podium": {
+          "sec": 0,
+          "hhmmss": "00:00:00"
+        },
+        "percentile_10": {
+          "sec": 0,
+          "hhmmss": "00:00:00"
+        },
+        "percentile_25": {
+          "sec": 0,
+          "hhmmss": "00:00:00"
+        },
+        "median": {
+          "sec": 0,
+          "hhmmss": "00:00:00"
+        },
+        "average": {
+          "sec": 0,
+          "hhmmss": "00:00:00"
+        },
+        "count": 0
+      },
+      "J U20": {
+        "winner": {
+          "sec": 7603,
+          "hhmmss": "02:06:43"
+        },
+        "podium": {
+          "sec": 8791,
+          "hhmmss": "02:26:31"
+        },
+        "percentile_10": {
+          "sec": 8297,
+          "hhmmss": "02:18:17"
+        },
+        "percentile_25": {
+          "sec": 9088,
+          "hhmmss": "02:31:28"
+        },
+        "median": {
+          "sec": 9989,
+          "hhmmss": "02:46:29"
+        },
+        "average": {
+          "sec": 10484,
+          "hhmmss": "02:54:44"
+        },
+        "count": 10
+      }
+    }
+  }
+}
